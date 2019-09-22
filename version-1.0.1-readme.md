@@ -1,14 +1,14 @@
 How to use the program as a regular user:
 
--after you open the program you can press P to start a benchmark
--if you have any error or crash , open the program using start_pB.bat
--a benchmark lasts about 12 seconds and you have a sound effect when it ends
--DO NOT ALT-TAB during benchmark , because the game uses resources only when focused
--DO NOT have any form of video or game open while benchmarking , because pB monitors GPU usage as a whole , not per process
--benchmarks can be found in "benchmarks/"
--when a benchmark is finished , the word "finished" is added at the end of that folder.
--ONLY nvidia GPUs were tested with this program , if you have an AMD gpu and you are willing to help test. tell me on discord
--pB has been tested ONLY on windows
+* after you open the program you can press P to start a benchmark
+* if you have any error or crash , open the program using start_pB.bat
+* a benchmark lasts about 12 seconds and you have a sound effect when it ends
+* DO NOT ALT-TAB during benchmark , because the game uses resources only when focused
+* DO NOT have any form of video or game open while benchmarking , because pB monitors GPU usage as a whole , not per process
+* benchmarks can be found in "benchmarks/"
+* when a benchmark is finished , the word "finished" is added at the end of that folder.
+* ONLY nvidia GPUs were tested with this program , if you have an AMD gpu and you are willing to help test. tell me on discord
+* pB has been tested ONLY on windows
 
 
 
