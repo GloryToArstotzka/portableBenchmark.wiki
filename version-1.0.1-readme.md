@@ -15,11 +15,11 @@ How to use the program as a regular user:
 
 How to use the program as a developer:
 
--first of all , all the rules above apply here too
--the mainly libraries used for this program were : psutil, GPUtil and win32api
-  -psutil was used for CPU, RAM usages
-  -GPUtil was used for GPU usages
-  -win32api was used to focus e_hunt for the benchmark
+* first of all , all the rules above apply here too
+* the mainly libraries used for this program were : psutil, GPUtil and win32api
+  * psutil was used for CPU, RAM usages
+  * GPUtil was used for GPU usages
+  * win32api was used to focus e_hunt for the benchmark
 -benchmarks have an advanced results folder. infomation there is organised like this
   -each sample starts with this order "CPU STATS, GPU STATS, MEMORY STATS"
     -CPU stats is made by 4 small categories : "CPU_USAGE, IO_counters, num_threads, num_handles"
